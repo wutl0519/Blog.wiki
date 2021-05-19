@@ -24,7 +24,7 @@ inlets 的目标是将局域网内部的本地服务（器）暴露到 Internet 
 > brew install inlets
 
 ## Windows
-> Windows不用安装，直接去下载inlets.exe，拖入命令行就能使用
+> Windows不用安装，直接去下载 [inlets.exe](https://github.com/inlets/inlets/releases)，拖入命令行就能使用
 >
 >类似于：C:\Users\wutl> C:\Users\wutl\Desktop\ [inlets.exe](https://github.com/inlets/inlets/releases)  server  ......
 
@@ -56,7 +56,7 @@ inlets 的目标是将局域网内部的本地服务（器）暴露到 Internet 
 >
 > inlets client  --**url**=ws://**公网IP**:**公网port**  --upstream=http://**127.0.0.1**:**本地服务port**  --token 上文生成的token
 >
-> 如果上述命令执行包安全错误，并且你对安全性要求不高的话，在结尾添加：**--insecure**。
+> 如果上述命令执行报错，并且你对安全性要求不高的话，在结尾添加：**--insecure**。
 > 
 > 例如：inlets client  --**url**=ws://**234.19.91.110**:**18080**  --upstream=http://**127.0.0.1**:**80**  --token thisistoken --insecure
 
