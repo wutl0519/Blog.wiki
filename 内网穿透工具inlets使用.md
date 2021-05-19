@@ -86,3 +86,9 @@ inlets 的目标是将局域网内部的本地服务（器）暴露到 Internet 
 ### 3. TTL
 默认情况下，inlets 是被配置为使用非加密隧道，这样的话就很容易受到攻击，我们可以启用 HTTPS 来进行通信，比如使用 Caddy。
 
+# 其他相关文章
+[inlets官方文档](https://github.com/inlets/inlets/blob/master/README_CN.md)
+
+[「工具推荐」inlets —— 利用 WebSocket 隧道实现内网穿透](https://learnku.com/articles/39464)
+
+[内网穿透工具ngrok和inlets，轻松将本地服务暴露到公网](https://dxysun.com/2021/01/31/nginxForInlets/)
