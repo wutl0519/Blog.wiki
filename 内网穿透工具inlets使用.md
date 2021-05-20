@@ -73,20 +73,16 @@ inlets 的目标是将局域网内部的本地服务（器）暴露到 Internet 
 > nohup inlets server --port=8888 --token=$token > nohup.log 2>&1 &
 
 # 客户端开启并配置inlets（Linux）
-> V3.0.0之前：
->
+V3.0.0之前：
 > inlets client  --**remote**=ws://**公网IP**:**公网port**  --upstream=http://**127.0.0.1**:**本地服务port**  --token=上文生成的token
->
-> V3.0.0之后
->
+
+V3.0.0之后
 > inlets client  --**url**=ws://**公网IP**:**公网port**  --upstream=http://**127.0.0.1**:**本地服务port**  --token 上文生成的token
->
-> 如果上述命令执行报错，并且你对安全性要求不高的话，在结尾添加：**--insecure**。
-> 
+
+_如果上述命令执行报错，并且你对安全性要求不高的话，在结尾添加：**--insecure**。_ 
 > 例如：inlets client  --**url**=ws://**234.19.91.110**:**18080**  --upstream=http://**127.0.0.1**:**80**  --token thisistoken --insecure
 
-> 上面的命令只能在前台运行，若想在后台运行，可使用如下命令：
->
+上面的命令只能在前台运行，若想在后台运行，可使用如下命令：
 > nohup inlets client  --**url**=ws://**公网IP**:**公网port**  --upstream=http://**127.0.0.1**:**本地服务port**  --token 上文生成的token --insecure > nohup.log 2>&1 &
 
 ## Windows如何隐藏窗口
