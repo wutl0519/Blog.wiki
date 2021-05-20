@@ -20,6 +20,31 @@ inlets 的目标是将局域网内部的本地服务（器）暴露到 Internet 
 >
 > curl -sLS https://get.inlets.dev | sh
 
+使用以上命令安装时可能会报如下错误
+> [root@wutl inlets]# curl -sLS https://get.inlets.dev | sudo sh <br/>
+> curl: (7) Failed connect to raw.githubusercontent.com:443; 拒绝连接
+
+可以通过修改/etc/hosts解决此问题
+> 1. 查询真实IP，在https://www.ipaddress.com/ 查询raw.githubusercontent.com的真实IP。<br/>
+> 2. 199.232.28.133 raw.githubusercontent.com
+
+修改完成后再执行一次自动安装命令
+
+
+使用以上办法如果安装还有问题的，则可以改为手动安装
+### Linux手动安装inlets
+1. 下载inlets
+> curl -sSLf https://github.com/inlets/inlets/releases/download/3.0.1/inlets  --output ./inlets <br/>
+或者 <br/>
+> curl -sSLf https://github.com.cnpmjs.org/inlets/inlets/releases/download/3.0.1/inlets  --output ./inlets
+>
+> https://github.com.cnpmjs.org ，是github的加速地址，国内访问速度还是可以的，比raw.githubusercontent.com要快
+
+然后加执行权限，移到bin目录下，方便其他用户直接使用
+> chmod +x inlets <br/>
+> mv inlets /usr/local/bin <br/>
+> 以上均在root用户下执行，如不是root用户，需要用sudo命令执行
+
 ## macOS
 > brew install inlets
 
